@@ -1,0 +1,51 @@
+{
+  "name": "mcp-memory",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Enhanced MCP memory server with semantic search and knowledge graph capabilities for AI assistants",
+  "main": "src/server.js",
+  "keywords": [
+    "mcp",
+    "memory",
+    "knowledge-graph",
+    "semantic-search",
+    "vector-database",
+    "pgvector",
+    "ai-assistant",
+    "claude",
+    "embeddings"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Calvin-Francis/memory-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Calvin-Francis/memory-mcp/issues"
+  },
+  "homepage": "https://github.com/Calvin-Francis/memory-mcp#readme",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "db:init": "psql -f migrations/init.sql"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "pg": "^8.11.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src",
+    "migrations",
+    "docs",
+    "README.md",
+    "LICENSE",
+    ".env.sample"
+  ]
+}
